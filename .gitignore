@@ -1,0 +1,44 @@
+# ── FAERS-QT Pipeline ──
+# Ignore raw FAERS quarterly data (huge files)
+data/raw/
+data/**/ASCII/
+
+# Ignore intermediate and output directories (generated)
+intermediate/
+output/
+
+# Ignore virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Memory / Claude
+memory/
+MEMORY.md
+.claude/
+.codex/
+
+# Logs
+*.log
